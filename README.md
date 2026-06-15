@@ -1,0 +1,1 @@
+script Python qui va boucler sur une plage de ports pour tester leur ouverture en utilisant les sockets. Optimisé pour accepter l’ip cible en tant que argument depuis le terminal .
